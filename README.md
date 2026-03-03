@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+## 자기 소개
+
+## 기술 스택
+
+## 프로젝트 
+
+
+## 연락처(이메일 주소)
 <!--
 **choha-maker/choha-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
